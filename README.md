@@ -2,7 +2,7 @@
 
 A website for discovering and downloading free Unity projects. Built with React, TypeScript, Tailwind CSS and Vite. There is no backend or database.
 
-Live site: https://monkeypeypey0-stack.github.io
+Live site: https://opensourceparadise.github.io
 
 ## 1. Run it on your computer
 

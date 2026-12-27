@@ -13,7 +13,7 @@ export const site = {
 
   /** Footer "Report Content" link, for creators and visitors to flag a project. */
   reportUrl:
-    'https://github.com/monkeypeypey0-stack/monkeypeypey0-stack.github.io/issues/new?title=Report%20content%3A%20',
+    'https://github.com/OpenSourceParadise/opensourceparadise.github.io/issues/new?title=Report%20content%3A%20',
 
   /** File in the public folder. */
   logo: 'logo.svg',
